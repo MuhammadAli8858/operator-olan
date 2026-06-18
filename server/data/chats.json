@@ -1,1 +1,23 @@
-{}
+{
+  "b95cbc84-f060-4eb3-acea-60ab7a3107da": {
+    "id": "b95cbc84-f060-4eb3-acea-60ab7a3107da",
+    "name": "Мухаммад Али Давлятов",
+    "email": "davlyatovmuhammadali223002@gmail.com",
+    "phone": "+998938318858",
+    "createdAt": "2026-06-18T06:03:58.141Z",
+    "messages": [
+      {
+        "id": "78d59b2e-30c4-40d5-b72d-639fca31b2d0",
+        "from": "user",
+        "text": "Заявка с формы «Контакты»:\nПривет",
+        "at": "2026-06-18T06:03:58.150Z"
+      },
+      {
+        "id": "0f47de77-814f-4d4d-9fe5-77b65d076f5b",
+        "from": "operator",
+        "text": "Првие",
+        "at": "2026-06-18T06:04:03.792Z"
+      }
+    ]
+  }
+}

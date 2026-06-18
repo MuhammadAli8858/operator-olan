@@ -204,8 +204,8 @@ export default function App() {
           ) : (
             <>
               <div className="shrink-0 border-b border-cyan-500/15 bg-slate-950 px-5 py-3">
-                <div className="font-bold text-white">{thread.name}</div>
-                <div className="text-xs text-slate-400">{thread.email} · {thread.phone}</div>
+                <div className="text-2xl font-bold text-white">{thread.name}</div>
+                <div className="text text-slate-400">Email: {thread.email} Тел: {thread.phone}</div>
               </div>
               <div ref={scrollRef} className="min-h-0 flex-1 space-y-3 overflow-y-auto p-4">
                 {thread.messages.length === 0 && (
